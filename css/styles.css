@@ -878,3 +878,17 @@ section {
         border-color: #25D366;
     }
 }
+
+.footer-btn.instagram {
+    background: #C13584;
+    color: #ffffff;
+    border-color: #C13584;
+}
+
+@media (prefers-color-scheme: dark) {
+    .footer-btn.instagram {
+        background: #C13584;
+        color: #ffffff;
+        border-color: #C13584;
+    }
+}
