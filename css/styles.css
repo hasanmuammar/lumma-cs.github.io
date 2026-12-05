@@ -892,3 +892,18 @@ section {
         border-color: #C13584;
     }
 }
+
+
+.footer-btn.threads {
+    background: #ffffff;
+    color: #101010;
+    border-color: #ffffff;
+}
+
+@media (prefers-color-scheme: dark) {
+    .footer-btn.threads {
+        background: #ffffff;
+        color: #101010;
+        border-color: #ffffff;
+    }
+}
